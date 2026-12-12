@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@neon/config": "^1.14.20",
+    "@neon/env": "^2.1.23",
     "@prisma/client": "^6.19.3",
     "@react-pdf/renderer": "^4.9.2",
     "jose": "^6.3.1",
